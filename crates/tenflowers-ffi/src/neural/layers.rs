@@ -499,7 +499,7 @@ impl Drop for PyParameter {
 ///     print(p.grad().shape())
 ///     # p.set_data(p.to_tensor() - lr * p.grad())  # optimizer-style update
 /// ```
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Debug)]
 pub struct PyDense {
     layer: Dense<f32>,

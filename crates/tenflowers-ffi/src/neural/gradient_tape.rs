@@ -245,7 +245,7 @@ impl Default for PyGradientTape {
 }
 
 /// Python binding for TrackedTensor
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Debug, Clone)]
 pub struct PyTrackedTensor {
     pub inner: Arc<TrackedTensor<f32>>,

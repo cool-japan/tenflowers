@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.2.1] - Unreleased
 
+- SciRS2 0.6.6; PyO3 0.30 migration
+
 ## [0.2.0] - 2026-07-13
 
 This release is a complete rewrite of the Python-facing, PyTorch-style implicit

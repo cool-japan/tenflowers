@@ -64,7 +64,7 @@ use tenflowers_core::Tensor;
 /// for row in t:
 ///     print(row.shape())      # [4]
 /// ```
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Debug, Clone)]
 pub struct PyTensor {
     pub tensor: Arc<Tensor<f32>>,
@@ -966,7 +966,7 @@ pub fn slice(
 /// tx   = tape.watch(x)          # returns PyTrackedTensor
 /// raw  = tx.tensor()            # unwrap back to PyTensor
 /// ```
-#[pyclass]
+#[pyclass(from_py_object)]
 #[derive(Debug, Clone)]
 pub struct PyTrackedTensor {
     pub tensor: Arc<TrackedTensor<f32>>,

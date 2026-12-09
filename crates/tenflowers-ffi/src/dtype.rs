@@ -11,7 +11,7 @@ use pyo3::prelude::*;
 use std::fmt;
 
 /// Supported data types for tensors
-#[pyclass(name = "DType")]
+#[pyclass(name = "DType", from_py_object)]
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub enum PyDType {
     /// 32-bit floating point (IEEE 754)
